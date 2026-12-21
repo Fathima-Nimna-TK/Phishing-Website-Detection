@@ -59,10 +59,8 @@ if submitted:
         [input_data],
         columns=features_names
     )
-
+    
     prediction = model.predict(input_df)[0]
-    scaled_data = scaler.transform(input_df)
-    scaled_prediction = model.predict(scaled_data)[0]
 
     st.subheader("Prediction Result")
 
